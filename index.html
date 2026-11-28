@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Plateful – Order food from restaurants near you</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;800&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="site-header">
+  <a class="logo" href="#top" aria-label="Plateful home"><span class="logo-mark">🍽️</span>Plateful</a>
+
+  <button class="menu-toggle" aria-expanded="false" aria-controls="main-nav">Menu</button>
+
+  <nav id="main-nav" class="main-nav" aria-label="Main">
+    <ul>
+      <li><a href="#categories" class="active">Categories</a></li>
+      <li><a href="#restaurants">Restaurants</a></li>
+      <li><a href="#offers">Offers</a></li>
+      <li><a href="#footer">Help</a></li>
+    </ul>
+  </nav>
+
+  <div class="header-actions">
+    <button class="location-pill">📍 Vijayawada</button>
+    <button class="btn btn-primary">Cart · 0</button>
+  </div>
+</header>
+
+<main id="top">
+  <section class="hero">
+    <h1>Hungry? Your favourite food is 30 minutes away.</h1>
+    <p>Browse restaurants, pick a cuisine and order in a few taps.</p>
+    <form class="search" role="search" onsubmit="return false">
+      <label class="sr-only" for="q">Search restaurants or dishes</label>
+      <input id="q" type="search" placeholder="Search biryani, pizza, cafes…">
+      <button class="btn btn-dark" type="submit">Search</button>
+    </form>
+  </section>
+
+  <section id="categories" class="section">
+    <h2>What are you craving?</h2>
+    <ul class="categories">
+      <li><button class="chip is-active">🍕 Pizza</button></li>
+      <li><button class="chip">🍛 Biryani</button></li>
+      <li><button class="chip">🍔 Burgers</button></li>
+      <li><button class="chip">🥟 Momos</button></li>
+      <li><button class="chip">🍜 Noodles</button></li>
+      <li><button class="chip">🥗 Healthy</button></li>
+      <li><button class="chip">🍰 Desserts</button></li>
+      <li><button class="chip">☕ Cafes</button></li>
+    </ul>
+  </section>
+
+  <section id="offers" class="offer">
+    <strong>Free delivery on your first order</strong>
+    <span>Use code <b>PLATE50</b> on orders above ₹199.</span>
+  </section>
+
+  <section id="restaurants" class="section">
+    <div class="section-head">
+      <h2>Restaurants near you</h2>
+      <p>6 places open now</p>
+    </div>
+
+    <div class="grid">
+      <div class="card-wrap featured">
+        <article class="card">
+          <div class="thumb t1"><span>🍛</span><em class="tag">Free delivery</em><button class="fav" aria-label="Save Spice Route">♡</button></div>
+          <div class="body">
+            <h3>Spice Route Biryani</h3>
+            <p class="cuisine">Hyderabadi · Mughlai · North Indian</p>
+            <ul class="meta"><li class="rating">★ 4.6</li><li>25–30 min</li><li>₹300 for two</li></ul>
+            <button class="btn btn-primary">View menu</button>
+          </div>
+        </article>
+      </div>
+
+      <div class="card-wrap">
+        <article class="card">
+          <div class="thumb t2"><span>🍕</span><em class="tag">20% off</em><button class="fav" aria-label="Save Napoli Oven">♡</button></div>
+          <div class="body">
+            <h3>Napoli Oven</h3>
+            <p class="cuisine">Pizza · Italian · Pasta</p>
+            <ul class="meta"><li class="rating">★ 4.4</li><li>30–35 min</li><li>₹500 for two</li></ul>
+            <button class="btn btn-primary">View menu</button>
+          </div>
+        </article>
+      </div>
+
+      <div class="card-wrap">
+        <article class="card">
+          <div class="thumb t3"><span>🍔</span><button class="fav" aria-label="Save Stack Burger Co.">♡</button></div>
+          <div class="body">
+            <h3>Stack Burger Co.</h3>
+            <p class="cuisine">Burgers · Fries · Shakes</p>
+            <ul class="meta"><li class="rating">★ 4.2</li><li>20–25 min</li><li>₹350 for two</li></ul>
+            <button class="btn btn-primary">View menu</button>
+          </div>
+        </article>
+      </div>
+
+      <div class="card-wrap">
+        <article class="card">
+          <div class="thumb t4"><span>🥟</span><em class="tag">Bestseller</em><button class="fav" aria-label="Save Momo Street">♡</button></div>
+          <div class="body">
+            <h3>Momo Street</h3>
+            <p class="cuisine">Tibetan · Chinese · Snacks</p>
+            <ul class="meta"><li class="rating">★ 4.5</li><li>15–20 min</li><li>₹200 for two</li></ul>
+            <button class="btn btn-primary">View menu</button>
+          </div>
+        </article>
+      </div>
+
+      <div class="card-wrap">
+        <article class="card">
+          <div class="thumb t5"><span>🥗</span><button class="fav" aria-label="Save Green Bowl">♡</button></div>
+          <div class="body">
+            <h3>Green Bowl</h3>
+            <p class="cuisine">Salads · Healthy · Smoothies</p>
+            <ul class="meta"><li class="rating">★ 4.3</li><li>25–30 min</li><li>₹400 for two</li></ul>
+            <button class="btn btn-primary">View menu</button>
+          </div>
+        </article>
+      </div>
+
+      <div class="card-wrap">
+        <article class="card">
+          <div class="thumb t6"><span>🍰</span><em class="tag">New</em><button class="fav" aria-label="Save Sugar &amp; Bean">♡</button></div>
+          <div class="body">
+            <h3>Sugar &amp; Bean Café</h3>
+            <p class="cuisine">Desserts · Coffee · Bakery</p>
+            <ul class="meta"><li class="rating">★ 4.7</li><li>20–30 min</li><li>₹250 for two</li></ul>
+            <button class="btn btn-primary">View menu</button>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer id="footer" class="site-footer">
+  <p><strong>Plateful</strong> – Lab Experiment 3: Responsive Layout with Grid &amp; Flexbox</p>
+  <ul>
+    <li><a href="#top">About</a></li>
+    <li><a href="#restaurants">Restaurants</a></li>
+    <li><a href="#footer">Contact</a></li>
+  </ul>
+</footer>
+
+<script>
+  const toggle = document.querySelector('.menu-toggle');
+  const nav = document.getElementById('main-nav');
+  toggle.addEventListener('click', () => {
+    const open = nav.classList.toggle('is-open');
+    toggle.setAttribute('aria-expanded', open);
+  });
+  document.querySelectorAll('.fav').forEach(b => b.addEventListener('click', () => {
+    const on = b.classList.toggle('is-on');
+    b.textContent = on ? '♥' : '♡';
+  }));
+  document.querySelectorAll('.chip').forEach(c => c.addEventListener('click', () => {
+    document.querySelectorAll('.chip').forEach(x => x.classList.remove('is-active'));
+    c.classList.add('is-active');
+  }));
+</script>
+</body>
+</html>
+
+
+
